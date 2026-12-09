@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090909"><meta name="description" content="Guess the Song — The ELLIENS music quiz">
+  <title>GUESS THE SONG — THE ELLIENS</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar"><a class="brand" href="#top">GUESS THE SONG</a><span class="eyebrow">THE ELLIENS • MUSIC QUIZ</span></header>
+    <section class="hero" id="top">
+      <div class="hero-copy"><p class="eyebrow">11 TRACKS · 3 ATTEMPTS · ONE PLAYLIST</p><h1>CAN YOU<br><span>GUESS THE SONG?</span></h1>
+      <p class="intro">Впізнай пісню The ELLIENS за коротким фрагментом. Чим менше слухаєш — тим більше балів отримуєш.</p>
+      <div class="stats"><div><strong>11</strong><small>ПІСЕНЬ</small></div><div><strong>1100</strong><small>МАКС. БАЛІВ</small></div><div><strong>3</strong><small>СПРОБИ</small></div></div>
+      <button class="primary" id="startBtn">ПОЧАТИ ГРУ <span>↗</span></button><p class="hint">Увімкни звук перед початком.</p></div>
+      <div class="hero-art" aria-hidden="true"><div class="art-ring"></div><div class="art-word">ELLIENS</div><div class="art-mark">E.</div><div class="art-caption">TURN IT UP<br>AND LISTEN CLOSELY</div></div>
+    </section>
+    <section class="game hidden" id="game">
+      <div class="section-head"><div><p class="eyebrow">GUESS THE SONG</p><h2>ВПІЗНАЙ ТРЕК</h2></div><div class="scorebox"><small>БАЛИ</small><strong id="score">0</strong></div></div>
+      <div class="progress-meta"><span id="question">ПИТАННЯ 01 / 11</span><span id="percent">9%</span></div><div class="progress"><span id="progressFill"></span></div>
+      <div class="player-card"><div class="playing"><span class="pulse"></span><div><small>NOW PLAYING</small><strong id="trackNo">TRACK 01</strong></div></div><div class="wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><p class="ready" id="playStatus">1 SECOND READY TO PLAY</p>
+        <div class="play-buttons"><button data-seconds="1">▶ 1 SEC <b>100 PTS</b></button><button data-seconds="2">▶ 2 SEC <b>75 PTS</b></button><button data-seconds="5">▶ 5 SEC <b>50 PTS</b></button><button data-seconds="10">▶ 10 SEC <b>25 PTS</b></button></div>
+        <p class="microcopy">Кожна наступна кнопка відкриває довший фрагмент. Усі фрагменти починаються з початку запису.</p>
+      </div>
+      <form id="answerForm" class="answer-area"><label for="answer">ТВОЯ ВІДПОВІДЬ <span>НАЗВА ПІСНІ</span></label><div class="answer-row"><input id="answer" autocomplete="off" placeholder="Наприклад: Crawling Whispers" required><button class="primary" type="submit">ПЕРЕВІРИТИ ↗</button></div><div class="attempt-row"><span id="attempts">СПРОБИ: 0 / 3</span><span id="feedback">ВВЕДИ НАЗВУ ТРЕКУ</span></div></form>
+      <div class="game-footer"><span>THE ELLIENS</span><span>BLACK × ORANGE</span></div>
+    </section>
+    <section class="result hidden" id="result"><p class="eyebrow">END OF THE PLAYLIST</p><div class="result-star">✦</div><h2>QUIZ<br><span>COMPLETED</span></h2><div class="final-score"><strong id="finalScore">0</strong><span>/ 1100</span></div><p class="result-label">ТВІЙ ФІНАЛЬНИЙ РЕЗУЛЬТАТ</p><div class="result-stats"><div><strong id="correctCount">0</strong><small>ВГАДАНО</small></div><div><strong id="wrongCount">0</strong><small>НЕ ВГАДАНО</small></div><div><strong id="accuracy">0%</strong><small>ТОЧНІСТЬ</small></div></div><h3>ПРАВИЛЬНІ ВІДПОВІДІ</h3><ol id="answerList" class="answer-list"></ol><button class="primary" id="restartBtn">ЗІГРАТИ ЩЕ РАЗ ↗</button></section>
+    <footer class="site-footer">GUESS THE SONG <span>© THE ELLIENS FAN QUIZ</span></footer>
+  </main>
+  <audio id="audio" preload="auto"></audio><script src="script.js"></script>
+</body></html>
