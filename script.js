@@ -31,6 +31,7 @@
   }
 
   function start() {
+    if (!audio) audio = $('audio');
     const tracks = window.TRACKS;
     if (!Array.isArray(tracks) || tracks.length !== TOTAL) {
       alert('Не вдалося завантажити список із 11 пісень. Онови сторінку й спробуй ще раз.');
@@ -144,9 +145,11 @@
     window.scrollTo(0, 0);
   }
 
+  window.startGame = start;
+
   function init() {
     audio = $('audio');
-    $('startBtn').addEventListener('click', start);
+    // Start is wired directly on the button for a reliable mobile tap.
     $('restartBtn').addEventListener('click', () => {
       clearTimeout(advanceTimer);
       stopAudio();
